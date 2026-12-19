@@ -11,8 +11,20 @@ section{padding:20px;background-color:#fffdf1;background-image:linear-gradient(#
 @media(max-width:720px){.hero{padding:16px 12px 138px}.hero p{font-size:15px}header span,.desk b{display:none}.desk button{font-size:14px}section{padding:12px}#square{width:92px;height:92px}.folders svg{margin:6px 10px 8px 0;width:40px}.stickers{margin:0}header{font-size:14px}.hero h1{font-size:clamp(28px,8vw,42px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media print{body{padding:0;background:white}main{margin:0}.desk,header,footer,nav,#demo button,#demo select,#demo details,#demo .hint,#demo input,.start{display:none}#demo article:not(:has(:checked)){display:none}.window,section,#demo article{border:none;box-shadow:none;background:white}#demo article{break-inside:avoid}}
-</style>
-<main><div class="window"><header>▣ &nbsp;Daniel Pedraza Fernández<span>MATEMÁTICAS.EXE</span><button style="margin-left:4px" title="Alternar ancho" aria-label="Alternar ancho" onclick="document.querySelector('main').classList.toggle('wide')">▣</button></header>
+
+button{color:#131735;max-width:100%;overflow-wrap:anywhere}
+main,.window,.folders>*{min-width:0}
+.desk{flex-wrap:wrap}
+#bank{max-width:100%}
+.fullview{display:block;color:white;text-align:right;font: bold 14px Arial;padding:6px 0 10px}
+html:not(.embedded) .fullview{display:none}
+.embedded main,.embedded .desk{width:80%;margin-left:0;margin-right:0}
+.embedded main{padding:0 6px}
+.embedded .desk{right:auto}
+@media(max-width:980px){.folders{grid-template-columns:1fr}}
+@media(max-width:540px){.embedded main{padding:0 2px}.window{padding:3px}nav button{padding:6px 4px;font-size:13px}.hero h1{font-size:clamp(20px,7vw,34px)}.hero{padding:16px 7px 112px}.hero svg{height:115px}header{font-size:13px}header button{display:none}.desk time{display:none}.desk button{font-size:13px;padding:7px}.folders b{font-size:16px}.folders svg{width:32px}.folders span{overflow-wrap:anywhere}section{padding:8px}#square{float:none;margin:0 auto 10px}.note{padding:10px}h2{font-size:20px;overflow-wrap:anywhere}.badge{letter-spacing:0}}
+</style><script>if(self!==top)document.documentElement.classList.add('embedded')</script>
+<main><a class="fullview" href="./Aula98_completa.html" target="_blank" rel="noopener">Abrir en una pestaña nueva ↗</a><div class="window"><header>▣ &nbsp;Daniel Pedraza Fernández<span>MATEMÁTICAS.EXE</span><button style="margin-left:4px" title="Alternar ancho" aria-label="Alternar ancho" onclick="document.querySelector('main').classList.toggle('wide')">▣</button></header>
 <nav aria-label="Secciones"></nav>
 <div id="home"><div class="hero"><svg viewBox="0 0 480 240" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" id="sky"></svg><div><div class="badge">★ AULA VIRTUAL · MADRID ★</div><h1>Matemáticas</h1><p>Daniel Pedraza Fernández</p><button class="go" onclick="go(3)">Abrir banco PAU ▶</button></div></div>
 <section><h2>Carpetas del aula</h2><div class="folders"></div>
